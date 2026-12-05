@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Website</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* BUTTON TRANSITION */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.2);
+        }
+
+        /* IMAGE TRANSFORM */
+        img {
+            width: 200px;
+            height: 150px;
+            transition: 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+        /* CARD DESIGN */
+        .card {
+            background-color: white;
+            width: 200px;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background-color: lightyellow;
+        }
+
+        /* TRANSFORM BOX */
+        .box {
+            background-color: orange;
+            width: 100px;
+            height: 100px;
+            margin: 30px auto;
+            transition: 0.5s;
+        }
+
+        .box:hover {
+            transform: rotate(45deg);
+        }
+
+        /* KEYFRAME ANIMATION */
+        .circle {
+            background-color: red;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin: 30px auto;
+
+            animation: move 2s infinite;
+        }
+
+        @keyframes move {
+            0% {
+                transform: translateX(-50px);
+            }
+
+            50% {
+                transform: translateX(50px);
+            }
+
+            100% {
+                transform: translateX(-50px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Animation Website</h1>
+
+    <p>Welcome to my CSS Effects Website!</p>
+
+    <h2>1. Button Transition</h2>
+    <button>Hover Me</button>
+
+    <h2>2. Image Transformation</h2>
+
+    <img src="https://picsum.photos/300/200"
+         alt="Sample Image">
+
+    <h2>3. Card Animation</h2>
+
+    <div class="card">
+        <h3>My Card</h3>
+        <p>This card moves upward on hover.</p>
+    </div>
+
+    <h2>4. Rotate Transform</h2>
+
+    <div class="box"></div>
+
+    <h2>5. Keyframe Animation</h2>
+
+    <div class="circle"></div>
+
+    <p>Thank You!</p>
+
+</body>
+</html>
