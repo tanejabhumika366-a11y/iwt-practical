@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara University Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .navbar {
+      display: flex;             /* Fixed 'display' spelling */
+      justify-content: space-between;
+      align-items: center;
+      background-color: #b91c1c;
+      padding: 15px 25px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding-left: 15px;        /* Fixed 'padding-left' spelling */
+    }
+    .hero {
+      text-align: center;
+      background-color: #fee2e2;
+      padding: 30px 20px;        /* Removed negative 'top' overlap so links stay clickable */
+    }
+    .hero h1 {
+      color: #991b1b;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 16px;
+      font-weight: bold;
+      color: #334155;
+    }
+    .content {
+      max-width: 900px;
+      margin: 25px auto;
+      padding: 0 20px;
+    }
+    .box {
+      background: white;
+      border: 1px solid #ddd;    /* Fixed 'border' spelling */
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .box h3 {
+      color: #b91c1c;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <h2 style="color:white;">Chitkara University</h2>
+    <nav class="nav-links">
+      <a href="#about">About Us</a>              <!-- Fixed 'href' attribute -->
+      <a href="#vision">Vision</a>
+      <a href="#departments">Departments</a>     <!-- Matched target ID -->
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Chitkara University</h1>
+    <p>Explore your potential anywhere.</p>
+  </section>
+
+  <main class="content">
+    <section id="about" class="box">
+      <h3>About Us</h3>
+      <p>Chitkara University is a leading institution focused on innovation, industry collaboration, and hands-on learning.</p> <!-- Properly closed <p> tag -->
+    </section>
+
+    <section id="vision" class="box">
+      <h3>Our Vision</h3>
+      <p>To be a globally recognized university fostering excellence in research, technology, and student-centered education.</p>
+    </section>
+
+    <section id="departments" class="box">
+      <h3>Computer Science &amp; Engineering</h3>
+      <p>Welcome to the CSE Department Portal.</p>
+    </section>
+  </main>
+</body>
+</html>
