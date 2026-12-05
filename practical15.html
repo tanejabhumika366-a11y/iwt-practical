@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic News Portal</title>
+  <style>
+    /* Base font size (1rem = 16px) */
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: sans-serif;
+      margin: 0;
+    }
+
+    /* VIEWPORT UNITS: vh (height) and vw (width) */
+    header {
+      background: black;
+      color: white;
+      height: 15vh;            /* 15% of screen height */
+      padding: 2vh 5vw;        /* Relative to screen height & width */
+    }
+
+    /* RELATIVE UNITS: % and rem */
+    .container {
+      width: 90%;              /* 90% of screen width */
+      margin: 1rem auto;
+    }
+
+    .card {
+      border: 1px solid black;
+      padding: 1rem;           /* 16px */
+      margin-bottom: 1rem;
+      width: 100%;             /* Mobile: 1 card per row */
+      box-sizing: border-box;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+    }
+
+    /* BREAKPOINT 1: TABLET (600px and up) */
+    @media (min-width: 600px) {
+      .news-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2%;
+      }
+      .card {
+        width: 48%;            /* Tablet: 2 cards per row */
+      }
+    }
+
+    /* BREAKPOINT 2: DESKTOP (992px and up) */
+    @media (min-width: 992px) {
+      html {
+        font-size: 18px;       /* Larger text on big screens */
+      }
+      .card {
+        width: 31%;            /* Desktop: 3 cards per row */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Daily News</h2>
+  </header>
+
+  <div class="container">
+    <div class="news-list">
+
+      <div class="card">
+        <h3>Tech News</h3>
+        <p>New AI tools help students learn faster.</p>
+      </div>
+
+      <div class="card">
+        <h3>Sports News</h3>
+        <p>Final match scheduled for Sunday evening.</p>
+      </div>
+
+      <div class="card">
+        <h3>Science News</h3>
+        <p>Astronomers discover a new nearby planet.</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
