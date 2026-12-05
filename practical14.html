@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic Flexbox Food Menu</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    /* 1. FLEX CONTAINER (Controls Direction, Wrapping, Alignment, Spacing) */
+    .menu-container {
+      display: flex;              /* Turns on Flexbox */
+      flex-direction: row;        /* Places items side-by-side */
+      flex-wrap: wrap;            /* Moves items to next line on small screens */
+      justify-content: center;    /* Centers items horizontally */
+      align-items: stretch;       /* Makes all boxes the same height */
+      gap: 15px;                  /* Space between boxes */
+    }
+
+    /* 2. FLEX ITEMS (Controls Sizing & Internal Alignment) */
+    .food-box {
+      flex: 1 1 200px;            /* Grow: 1, Shrink: 1, Starting width: 200px */
+      border: 2px solid black;
+      padding: 15px;
+
+      /* Flexbox inside each box */
+      display: flex;
+      flex-direction: column;     /* Stacks text top-to-bottom */
+      justify-content: space-between; /* Pushes price to the bottom */
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Simple Food Menu</h2>
+
+  <div class="menu-container">
+
+    <div class="food-box">
+      <h3>Burger</h3>
+      <p>Cheese, lettuce, and tomato.</p>
+      <b>$8</b>
+    </div>
+
+    <div class="food-box">
+      <h3>Pizza</h3>
+      <p>Thin crust with mozzarella and fresh basil leaves.</p>
+      <b>$12</b>
+    </div>
+
+    <div class="food-box">
+      <h3>Salad</h3>
+      <p>Fresh greens and avocado.</p>
+      <b>$9</b>
+    </div>
+
+    <div class="food-box">
+      <h3>Cake</h3>
+      <p>Warm chocolate cake.</p>
+      <b>$6</b>
+    </div>
+
+  </div>
+
+</body>
+</html>
