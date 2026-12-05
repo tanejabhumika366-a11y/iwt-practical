@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Pseudo-Classes & Pseudo-Elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    /* =========================================
+       1. PSEUDO-ELEMENTS (::before & ::after)
+       Inserts content via CSS without changing HTML
+       ========================================= */
+
+    /* Decorative stars around the heading */
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    h1::before {
+      content: "★ ";
+      color: #f39c12;
+    }
+
+    h1::after {
+      content: " ★";
+      color: #f39c12;
+    }
+
+    /* Decorative quotation marks around a quote */
+    blockquote {
+      background-color: #ffffff;
+      padding: 15px 20px;
+      border-left: 4px solid #3498db;
+      font-style: italic;
+      margin: 20px 0;
+    }
+
+    blockquote::before {
+      content: "“";
+      font-size: 24px;
+      font-weight: bold;
+      color: #3498db;
+    }
+
+    blockquote::after {
+      content: "”";
+      font-size: 24px;
+      font-weight: bold;
+      color: #3498db;
+    }
+
+    /* Functional "NEW" tag added after highlighted items */
+    .new-item::after {
+      content: "NEW";
+      background-color: #e74c3c;
+      color: white;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 8px;
+    }
+
+    /* Functional arrow icon added after links */
+    a::after {
+      content: " ↗";
+    }
+
+    /* =========================================
+       2. PSEUDO-CLASSES (:hover, :focus, :first-child)
+       Styles elements based on user action or position
+       ========================================= */
+
+    ul {
+      list-style: none;
+      padding: 0;
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+
+    li {
+      padding: 12px 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Targets the first list item */
+    li:first-child {
+      font-weight: bold;
+      background-color: #eaf2f8;
+    }
+
+    /* Targets every even list item */
+    li:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    /* Highlights row when mouse hovers over it */
+    li:hover {
+      background-color: #d6eaf8;
+      cursor: pointer;
+    }
+
+    /* Highlights input box when clicked/selected */
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      border: 2px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #3498db;
+      background-color: #eef7fc;
+    }
+
+    /* Changes button color on hover and shrinks slightly on click */
+    button {
+      margin-top: 10px;
+      padding: 10px 16px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Course Notice Board</h1>
+
+  <blockquote>
+    Write clean code every day to master web development.
+  </blockquote>
+
+  <ul>
+    <li>Weekly Class Schedule</li>
+    <li class="new-item">CSS Pseudo-Elements Lab</li>
+    <li>C Programming Practice</li>
+    <li class="new-item">Linux File Permissions Quiz</li>
+  </ul>
+
+  <p>View study notes on the <a href="#">Student Portal</a></p>
+
+  <input type="text" placeholder="Click here to test :focus...">
+  <button>Submit Note</button>
+
+</body>
+</html>
