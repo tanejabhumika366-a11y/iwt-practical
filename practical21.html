@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara TechFest 2026</title>
+
+  <!-- Single Combined CSS (Reduces HTTP requests) -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Responsive Header */
+    header {
+      background-color: #b91c1c;
+      color: white;
+      padding: 15px 5%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background-color: #fee2e2;
+      text-align: center;
+      padding: 30px 5%;
+    }
+
+    .hero h1 {
+      color: #991b1b;
+      margin-bottom: 8px;
+    }
+
+    /* Responsive Grid Container */
+    .container {
+      width: 92%;
+      max-width: 1000px;
+      margin: 25px auto;
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+    }
+
+    /* Responsive Image & Video Sizing */
+    .card img,
+    .card video {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .card-body h3 {
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      background-color: #b91c1c;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* Tablet & Mobile Adjustment */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav a {
+        margin: 0 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Chitkara TechFest 2026</h2>
+    <nav>
+      <a href="#events">Events</a>
+      <a href="#video">Promo</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Explore Your Potential Anywhere</h1>
+    <p>Annual Inter-College Coding, Robotics &amp; Design Fest</p>
+  </section>
+
+  <main class="container" id="events">
+    <div class="event-grid">
+
+      <!-- Optimized WebP Image with Lazy Loading -->
+      <div class="card">
+        <img src="hackathon.webp" width="600" height="400" loading="lazy" alt="24-Hour Hackathon">
+        <div class="card-body">
+          <h3>24-Hour Hackathon</h3>
+          <p>Collaborate with teams to build web and AI solutions.</p>
+          <a href="#register" class="btn">Register Now</a>
+        </div>
+      </div>
+
+      <!-- Optimized Cross-Browser Video with preload="none" -->
+      <div class="card" id="video">
+        <video controls preload="none" poster="event-poster.webp" width="600" height="400">
+          <source src="event-promo.webm" type="video/webm">
+          <source src="event-promo.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <div class="card-body">
+          <h3>Event Highlights</h3>
+          <p>Watch last year's campus tech showcase on demand.</p>
+          <a href="#register" class="btn">Join Event</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
