@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -14,6 +13,22 @@
 
         h1 {
             color: darkblue;
+        }
+
+        /* HORIZONTAL CONTAINER */
+        .row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap; /* Wraps cleanly if the screen is too narrow */
+            gap: 30px;       /* Space between each item */
+            margin-top: 40px;
+        }
+
+        .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         /* BUTTON TRANSITION */
@@ -47,7 +62,6 @@
             background-color: white;
             width: 200px;
             padding: 20px;
-            margin: 30px auto;
             border-radius: 10px;
             transition: 0.5s;
         }
@@ -62,7 +76,6 @@
             background-color: orange;
             width: 100px;
             height: 100px;
-            margin: 30px auto;
             transition: 0.5s;
         }
 
@@ -76,7 +89,6 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            margin: 30px auto;
 
             animation: move 2s infinite;
         }
@@ -104,30 +116,40 @@
 
     <p>Welcome to my CSS Effects Website!</p>
 
-    <h2>1. Button Transition</h2>
-    <button>Hover Me</button>
+    <!-- HORIZONTAL ROW OF ALL ITEMS -->
+    <div class="row">
 
-    <h2>2. Image Transformation</h2>
+        <div class="item">
+            <h2>1. Button Transition</h2>
+            <button>Hover Me</button>
+        </div>
 
-    <img src="https://picsum.photos/300/200"
-         alt="Sample Image">
+        <div class="item">
+            <h2>2. Image Transformation</h2>
+            <img src="https://picsum.photos/300/200" alt="Sample Image">
+        </div>
 
-    <h2>3. Card Animation</h2>
+        <div class="item">
+            <h2>3. Card Animation</h2>
+            <div class="card">
+                <h3>My Card</h3>
+                <p>This card moves upward on hover.</p>
+            </div>
+        </div>
 
-    <div class="card">
-        <h3>My Card</h3>
-        <p>This card moves upward on hover.</p>
+        <div class="item">
+            <h2>4. Rotate Transform</h2>
+            <div class="box"></div>
+        </div>
+
+        <div class="item">
+            <h2>5. Keyframe Animation</h2>
+            <div class="circle"></div>
+        </div>
+
     </div>
 
-    <h2>4. Rotate Transform</h2>
-
-    <div class="box"></div>
-
-    <h2>5. Keyframe Animation</h2>
-
-    <div class="circle"></div>
-
-    <p>Thank You!</p>
+    <p style="margin-top: 40px;">Thank You!</p>
 
 </body>
 </html>
