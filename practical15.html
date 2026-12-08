@@ -4,7 +4,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Basic News Portal</title>
   <style>
-    /* Base font size (1rem = 16px) */
+    
     html {
       font-size: 16px;
     }
@@ -14,25 +14,25 @@
       margin: 0;
     }
 
-    /* VIEWPORT UNITS: vh (height) and vw (width) */
+   
     header {
       background: black;
       color: white;
-      height: 15vh;            /* 15% of screen height */
-      padding: 2vh 5vw;        /* Relative to screen height & width */
+      height: 15vh;            
+      padding: 2vh 5vw;       
     }
 
-    /* RELATIVE UNITS: % and rem */
+   
     .container {
-      width: 90%;              /* 90% of screen width */
+      width: 90%;             
       margin: 1rem auto;
     }
 
     .card {
       border: 1px solid black;
-      padding: 1rem;           /* 16px */
+      padding: 1rem;         
       margin-bottom: 1rem;
-      width: 100%;             /* Mobile: 1 card per row */
+      width: 100%;             
       box-sizing: border-box;
     }
 
@@ -40,7 +40,7 @@
       font-size: 1.2rem;
     }
 
-    /* BREAKPOINT 1: TABLET (600px and up) */
+   
     @media (min-width: 600px) {
       .news-list {
         display: flex;
@@ -48,17 +48,16 @@
         gap: 2%;
       }
       .card {
-        width: 48%;            /* Tablet: 2 cards per row */
-      }
+        width: 48%;            
     }
 
-    /* BREAKPOINT 2: DESKTOP (992px and up) */
+ 
     @media (min-width: 992px) {
       html {
-        font-size: 18px;       /* Larger text on big screens */
+        font-size: 18px;     
       }
       .card {
-        width: 31%;            /* Desktop: 3 cards per row */
+        width: 31%;            
       }
     }
   </style>
