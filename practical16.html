@@ -14,12 +14,7 @@
       padding: 20px;
     }
 
-    /* =========================================
-       1. PSEUDO-ELEMENTS (::before & ::after)
-       Inserts content via CSS without changing HTML
-       ========================================= */
-
-    /* Decorative stars around the heading */
+    
     h1 {
       text-align: center;
       color: #2c3e50;
@@ -35,7 +30,7 @@
       color: #f39c12;
     }
 
-    /* Decorative quotation marks around a quote */
+   
     blockquote {
       background-color: #ffffff;
       padding: 15px 20px;
@@ -58,7 +53,7 @@
       color: #3498db;
     }
 
-    /* Functional "NEW" tag added after highlighted items */
+   
     .new-item::after {
       content: "NEW";
       background-color: #e74c3c;
@@ -70,15 +65,12 @@
       margin-left: 8px;
     }
 
-    /* Functional arrow icon added after links */
+ 
     a::after {
       content: " ↗";
     }
 
-    /* =========================================
-       2. PSEUDO-CLASSES (:hover, :focus, :first-child)
-       Styles elements based on user action or position
-       ========================================= */
+   
 
     ul {
       list-style: none;
@@ -93,24 +85,24 @@
       border-bottom: 1px solid #eee;
     }
 
-    /* Targets the first list item */
+   
     li:first-child {
       font-weight: bold;
       background-color: #eaf2f8;
     }
 
-    /* Targets every even list item */
+ 
     li:nth-child(even) {
       background-color: #f9f9f9;
     }
 
-    /* Highlights row when mouse hovers over it */
+    
     li:hover {
       background-color: #d6eaf8;
       cursor: pointer;
     }
 
-    /* Highlights input box when clicked/selected */
+   
     input {
       width: 100%;
       padding: 10px;
@@ -126,7 +118,7 @@
       background-color: #eef7fc;
     }
 
-    /* Changes button color on hover and shrinks slightly on click */
+    
     button {
       margin-top: 10px;
       padding: 10px 16px;
