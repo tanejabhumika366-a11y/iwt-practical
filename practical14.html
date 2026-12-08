@@ -8,26 +8,24 @@
       padding: 20px;
     }
 
-    /* 1. FLEX CONTAINER (Controls Direction, Wrapping, Alignment, Spacing) */
+    
     .menu-container {
-      display: flex;              /* Turns on Flexbox */
-      flex-direction: row;        /* Places items side-by-side */
-      flex-wrap: wrap;            /* Moves items to next line on small screens */
-      justify-content: center;    /* Centers items horizontally */
-      align-items: stretch;       /* Makes all boxes the same height */
-      gap: 15px;                  /* Space between boxes */
+      display: flex;            
+      flex-direction: row;        
+      flex-wrap: wrap;            
+      justify-content: center;    
+      align-items: stretch;       
+      gap: 15px;                 
     }
 
-    /* 2. FLEX ITEMS (Controls Sizing & Internal Alignment) */
+    
     .food-box {
-      flex: 1 1 200px;            /* Grow: 1, Shrink: 1, Starting width: 200px */
+      flex: 1 1 200px;           
       border: 2px solid black;
       padding: 15px;
-
-      /* Flexbox inside each box */
       display: flex;
-      flex-direction: column;     /* Stacks text top-to-bottom */
-      justify-content: space-between; /* Pushes price to the bottom */
+      flex-direction: column;     
+      justify-content: space-between; 
     }
   </style>
 </head>
